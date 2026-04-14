@@ -1,0 +1,182 @@
+{
+  "event": {
+    "title": "From AI Hype To Real Business Results",
+    "subtitle": "Gain the AI expertise, tools, and real-world strategies to deliver better outcomes, improve performance, and naturally grow your revenue.",
+    "date": "Sunday, April 19th, 2026",
+    "time": "9am-3pm",
+    "location": {
+      "venue": "Benedictine University \u2013 Goodwin Hall of Business",
+      "address": "5700 College Rd. Lisle, IL 60532"
+    },
+    "food": "Box Lunch w/Vegan Options",
+    "tickets": "$45",
+    "virtual": {
+      "platform": "MS Teams",
+      "capacity": 500,
+      "meetingId": "258 718 365 958 44",
+      "passcode": "wz74b7vz",
+      "joinUrl": "https://teams.microsoft.com/meet/25871836595844?p=JXNhHhvtC12BlGqIst"
+    }
+  },
+  "promises": [
+    "Increase Team Productivity. Reduce Manual Work.",
+    "Combat Agile & AI Fatigue: Gain proven strategies to manage team burnout and personal overwhelm in a high-velocity environment.",
+    "Practical AI Application: Skip the 'what-if' theory. Watch live demonstrations of AI-driven backlog refinement, story generation, and productivity workflows.",
+    "Your AI Roadmap: Walk away with a tangible, step-by-step framework for adopting AI within your specific organizational structure."
+  ],
+  "agenda": [
+    {
+      "time": "9:00 AM",
+      "title": "Registration, Light-Breakfast & Networking",
+      "type": "networking",
+      "duration": 60
+    },
+    {
+      "time": "10:00 AM",
+      "title": "Opening Remarks",
+      "speaker": "Chris Lutz",
+      "role": "Synergies4 CEO",
+      "type": "keynote",
+      "duration": 10
+    },
+    {
+      "time": "10:10 AM",
+      "title": "Agile in the Age of AI",
+      "speaker": "Sohaib Khan",
+      "role": "Synergies4 CFO",
+      "type": "session",
+      "duration": 20,
+      "description": "In this session, we close the gap between Agile, AI, and governance. We will show how we connect the evolution of Agile, AI\u2011enabled leadership, and our Adaptive Governance Delivery Framework (AGDF) with our product, S4's ShadowShield, into a single, practical story that helps you move faster while staying in control."
+    },
+    {
+      "time": "10:30 AM",
+      "title": "AI: The Governance Gap",
+      "speaker": "Rance Johnson",
+      "role": "SVP",
+      "type": "session",
+      "duration": 10,
+      "description": "Drawing on graduate research in AI ethics and governance at the University of East London and forty years of enterprise technology leadership, Rance examines the governance gap that most organizations don't see until something goes wrong. This session names the three governance failures he found inside real organizations, offers a practical four-pillar framework for closing the gap."
+    },
+    {
+      "time": "10:40 AM",
+      "title": "AI Practical Exposure",
+      "speaker": "Dave Davis & Robert Wallace",
+      "role": "Synergies4 Sr. Executive Advisor",
+      "type": "workshop",
+      "duration": 65,
+      "description": "In 70 minutes, we'll take you from AI curiosity to practical capability by previewing our two flagship courses: AI-Powered Your Role and AI Manager. You'll see how we design these classes using our proprietary Genie\u2122 AI learning content generator. We'll do a live demo where you build your own GenAI Personal Operating Profile (POP)."
+    },
+    {
+      "time": "11:45 AM",
+      "title": "Box Lunch & Networking",
+      "type": "break",
+      "duration": 30
+    },
+    {
+      "time": "12:15 PM",
+      "title": "The Leadership Imperative",
+      "speaker": "Robert (Bob) Bates",
+      "role": "Author, IT Visionary",
+      "type": "session",
+      "duration": 30
+    },
+    {
+      "time": "12:45 PM",
+      "title": "AI as a Strategy \u2014 Winning in a Fast-Moving Market",
+      "speaker": "Flor Hernandez",
+      "role": "CEO, The Hernandez Marketing Company",
+      "type": "session",
+      "duration": 15,
+      "description": "In a market that is constantly evolving, understanding AI is no longer optional\u2014it is foundational. By applying AI to real work, individuals and businesses gain speed, clarity, and efficiency, positioning themselves ahead of the market."
+    },
+    {
+      "time": "1:00 PM",
+      "title": "AI Panel Discussion",
+      "type": "panel",
+      "duration": 45
+    },
+    {
+      "time": "1:45 PM",
+      "title": "AI Acceleration vs. Human Capacity",
+      "speaker": "Raymond Cheong",
+      "role": "Synergies4 COO",
+      "type": "session",
+      "duration": 25,
+      "description": "Strategies to stay effective and drive delivery without burnout."
+    },
+    {
+      "time": "2:10 PM",
+      "title": "Human Edge - Leadership in an AI-Driven World",
+      "speaker": "Dr. Barbara Schiller",
+      "role": "S4 Advisor",
+      "type": "session",
+      "duration": 15
+    },
+    {
+      "time": "2:25 PM",
+      "title": "AI Demystified - Build an AI Demo & Audience",
+      "speaker": "Robert Wallace",
+      "type": "demo",
+      "duration": 5
+    },
+    {
+      "time": "2:30 PM",
+      "title": "AI Demo, Closing Note & Evening Connection",
+      "type": "closing",
+      "duration": 30
+    }
+  ],
+  "speakers": [
+    {
+      "name": "Chris Lutz",
+      "role": "CEO",
+      "company": "Synergies4"
+    },
+    {
+      "name": "Sohaib Khan",
+      "role": "CFO",
+      "company": "Synergies4"
+    },
+    {
+      "name": "Rance Johnson",
+      "role": "SVP",
+      "company": "Synergies4"
+    },
+    {
+      "name": "Dave Davis",
+      "role": "Sr. Executive Advisor",
+      "company": "Synergies4"
+    },
+    {
+      "name": "Robert Wallace",
+      "role": "Sr. Executive Advisor",
+      "company": "Synergies4"
+    },
+    {
+      "name": "Robert (Bob) Bates",
+      "role": "Author, IT Visionary",
+      "company": "Independent"
+    },
+    {
+      "name": "Flor Hernandez",
+      "role": "CEO",
+      "company": "The Hernandez Marketing Company"
+    },
+    {
+      "name": "Raymond Cheong",
+      "role": "COO",
+      "company": "Synergies4"
+    },
+    {
+      "name": "Dr. Barbara Schiller",
+      "role": "Advisor",
+      "company": "Synergies4"
+    }
+  ],
+  "whySynergies4": [
+    "Most conferences talk about AI and Agile.",
+    "We focus on what actually works when you go back to your organization on Monday.",
+    "With decades of combined experience in Agile transformation and AI adoption, Synergies4 has worked with leaders, teams, and enterprises across industries to turn ideas into real outcomes.",
+    "Our sessions are built around practical application\u2014not theory\u2014so you leave with clarity, not just inspiration."
+  ]
+}
